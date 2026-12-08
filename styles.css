@@ -1,0 +1,36 @@
+body{
+    font-family: serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #000;
+}
+.card{
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    border-bottom: 5px solid #4B332F;
+    border-style: outset;
+    background: #B28B84;
+    transition: all 0.4s ease;
+}
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgb(0 0 0 0.3);
+    background-color:  #c78d83;
+
+}
+.avatar{
+    width: 100px;
+    border-radius: 150px;
+    box-shadow: 8px 10px 10px #4B332F;
+    transition: transform 0.4s ease;
+}
+.card:hover .avatar {
+    transform: scale(1.1);
+}
+.info{
+    text-align: center;
+    text-shadow: 5px 5px 3px #744f49;
+}
